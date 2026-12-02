@@ -1,12 +1,12 @@
 # Wheel Tech Group
 
-Remote IT support & project help for small businesses, home offices, and home labs — plus ATS-safe resume packs for tech careers.
+Project consulting & remote IT support for small businesses, home offices, and home labs — plus ATS-safe resume packs for tech careers.
 
 🌐 **Website:** [wheeltechgroup.us](https://wheeltechgroup.us)
 
 ## What we do
 
-- **Ongoing IT support & one-off projects** — identity & SSO, cloud & automation, Microsoft 365 & Google Workspace, documentation, UniFi, NAS, and Docker/self-hosted setups. Remote only, quoted per engagement.
+- **Ongoing IT support & project-based consulting** — identity & SSO, cloud & automation, Microsoft 365 & Google Workspace, documentation, UniFi, NAS, and Docker/self-hosted setups. Remote only, quoted per engagement.
 - **Resume packs for tech careers** — ATS-safe resume, cover letter, and references templates with role-specific bullet banks for IT help desk, systems/DevOps, and cloud/SRE roles. Available in our [Etsy shop](https://www.etsy.com/shop/WheelTechGroup).
 
 ## Open source
