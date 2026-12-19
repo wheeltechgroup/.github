@@ -7,11 +7,11 @@ Project consulting & remote IT support for small businesses, home offices, and h
 ## What we do
 
 - **Ongoing IT support & project-based consulting** — identity & SSO, cloud & automation, Microsoft 365 & Google Workspace, documentation, UniFi, NAS, and Docker/self-hosted setups. Remote only, quoted per engagement.
-- **Resume packs for tech careers** — ATS-safe resume, cover letter, and references templates with role-specific bullet banks for IT help desk, systems/DevOps, and cloud/SRE roles. Available in our [Etsy shop](https://www.etsy.com/shop/WheelTechGroup).
+- **Resume packs for tech careers** — ATS-safe resume, cover letter, and references templates with role-specific bullet banks for IT help desk, systems/DevOps, cloud/SRE, cybersecurity/SOC, and network engineer roles — plus self-review, small-business IT, and homelab kits. Available in our [Etsy shop](https://www.etsy.com/shop/WheelTechGroup).
 
 ## Open source
 
-- **[Docker Homelab Stacks](https://github.com/wheeltechgroup/docker-homelab-stacks)** — free, MIT-licensed Docker Compose templates with a README for every stack: Portainer, Plex, Nextcloud, Immich, Radarr, Sonarr, Prowlarr, two VPN download stacks, and more.
+- **[Docker Homelab Stacks](https://github.com/wheeltechgroup/docker-homelab-stacks)** — free, MIT-licensed Docker Compose templates with a README for every stack: 19 templates including Portainer, Plex, Nextcloud, Immich, Home Assistant, Radarr, Sonarr, Prowlarr, two VPN download stacks, and a Tailscale subnet router for remote access.
 
 ## Contact
 
