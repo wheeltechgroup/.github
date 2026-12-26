@@ -4,6 +4,8 @@ Project consulting & remote IT support for small businesses, home offices, and h
 
 🌐 **Website:** [wheeltechgroup.us](https://wheeltechgroup.us)
 
+📋 **Free checklist:** [Replace Your Subscriptions — The Self-Hosted Exit Checklist](https://wheeltechgroup.us/checklist.html) — what to replace first (Immich, Nextcloud, Jellyfin, Vaultwarden), safe setup order, and backup rules before you cancel anything.
+
 ## What we do
 
 - **Ongoing IT support & project-based consulting** — identity & SSO, cloud & automation, Microsoft 365 & Google Workspace, documentation, UniFi, NAS, and Docker/self-hosted setups. Remote only, quoted per engagement.
