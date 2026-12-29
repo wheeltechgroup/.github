@@ -8,6 +8,8 @@ Project consulting & remote IT support for small businesses, home offices, and h
 
 ▶️ **YouTube:** [@WheelTechGroup](https://www.youtube.com/@WheelTechGroup) — homelab & self-hosting Shorts
 
+📌 **Pinterest:** [@wheeltechgroup](https://www.pinterest.com/wheeltechgroup/) — resume, homelab & IT tips
+
 📋 **Free checklist:** [Replace Your Subscriptions — The Self-Hosted Exit Checklist](https://wheeltechgroup.us/checklist.html) — what to replace first (Immich, Nextcloud, Jellyfin, Vaultwarden), safe setup order, and backup rules before you cancel anything.
 
 ## What we do
